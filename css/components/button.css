@@ -1,0 +1,13 @@
+.btn-coral {
+	background-color: #E36A6A;
+	padding: 15px 20px;
+	border-radius: 4px;
+	color:white;
+	font-weight: bold;
+	font-family: "Delius Swash Caps";
+	text-decoration: none;
+}
+
+.btn-coral:hover {
+	background-color: #d4555c;
+}
